@@ -1,0 +1,12 @@
+*.pt binary
+*.pth binary
+*.ckpt binary
+*.pkl binary
+*.pickle binary
+*.safetensors binary
+*.bin binary
+*.pyd binary
+*.so binary
+*.dll binary
+*.dylib binary
+*.exe binary

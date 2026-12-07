@@ -1,0 +1,4 @@
+Synthetic files for the model-airlock documentation example.
+They are not a working model and they are not meant to be executed or unpickled.
+checkpoint.pt names os.system in pickle opcodes and does not call it.
+model-airlock only reads these bytes; it does not load them.

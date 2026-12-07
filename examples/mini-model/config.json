@@ -1,0 +1,6 @@
+{
+  "model_type": "example",
+  "auto_map": {
+    "AutoModel": "modeling_example.ExampleModel"
+  }
+}
