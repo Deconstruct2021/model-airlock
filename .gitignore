@@ -1,5 +1,7 @@
 __pycache__/
 *.py[cod]
+# Example fixtures use this extension on purpose. They are not compiled modules.
+!examples/**/*.pyd
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
